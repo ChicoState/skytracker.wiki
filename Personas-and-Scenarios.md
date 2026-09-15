@@ -1,4 +1,4 @@
-#Thomas 
+# Thomas 
 
 Age: 10
 Gender: Male
@@ -20,7 +20,7 @@ Scenario:
 
 
 
-#George
+# George
 
 Age: 48
 Gender: Male
@@ -39,8 +39,10 @@ Scenario:
 
 
 
-#Sage
+# Sage
+
 <img width="272" height="260" alt="Screenshot from 2026-09-15 15-26-18" src="https://github.com/user-attachments/assets/d47010b3-0e50-4f59-b90d-4ce867f1c7b3" />
+
 Age: 34
 Gender: Female
 Job Title: Sales and Marketing
