@@ -28,7 +28,7 @@ Thomas is a very active, curious fifth-grader with a budding interest in astrono
 
 # George
 
-
+<img width="740" height="493" alt="astronomer-fieldresearch-naturallandscapes_882186-14345" src="https://github.com/user-attachments/assets/9b268202-a0be-4e5a-be51-9f80988e6417" />
 
 **Age:** 48  
 **Gender:** Male  
@@ -49,7 +49,7 @@ Thomas is a very active, curious fifth-grader with a budding interest in astrono
 George is part family man and part man of science. He has always been interested in space since childhood, and he wants to share his passion with others. While the stress and problems of pursuing his passions at work can affect him at times, he never seems to lose the energy that a normal person would during his off-hours. Constantly, he would drag his family to areas where they could best view the exciting sky phenomena that occur, along with bringing his 15-year-old son to the beautiful Virginia lakes for fishing.
 
 **Scenario:**  
--- FILL --
+George just had a double shift at work right before the week ended and hasn’t had the time to plan and discuss with his family about the imminent stargazing they could do the next day. While eating dinner with the family, he vehemently complains to his wife that he would have preferred to get notifications about future events at a reasonable time before they happen.
 
 ---
 
