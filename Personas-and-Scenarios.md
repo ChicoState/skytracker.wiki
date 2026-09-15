@@ -22,7 +22,7 @@
 Thomas is a very active, curious fifth-grader with a budding interest in astronomy. He has a poster of the solar system on his bedroom wall. His parents are not very well-off, but they want to encourage his interests, so they just got him his first telescope for Christmas. His dad works too much and doesn’t have much time during the day to spend with Thomas, so they’re planning to take the telescope out at night soon. His mom thinks they should go when something interesting is happening, like a meteor shower or an eclipse. 
 
 **Scenario:**  
--- FILL --
+Thomas has been practicing with his new telescope on the balcony of their apartment, but wants to go somewhere with less light pollution. His mom is going to start planning a trip.
 
 ---
 
