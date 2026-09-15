@@ -1,89 +1,81 @@
 # Thomas 
 
-Age: 10
 
-Gender: Male
 
-Education: 5th grade
+**Age:** 10  
+**Gender:** Male  
+**Education:** 5th grade  
+**Lives in:** Tucson, Arizona  
 
-Lives in: Tucson, Arizona
-
-Hobbies:
+**Hobbies:**  
 - Building model trains
 - Soccer
 - Astronomy
 
-Goals:
+**Goals:**
 - Parents want to easily plan an outing with Thomas during an interesting astronomical event
 - Need to know whether the sky will be clear enough for stargazing on a given night
 - Thomas wants to learn fun astronomy facts
 - Need to find a local observatory or a location outside the city with low light pollution.
 
-Notes:
-
+**Notes:**  
 Thomas is a very active, curious fifth-grader with a budding interest in astronomy. He has a poster of the solar system on his bedroom wall. His parents are not very well-off, but they want to encourage his interests, so they just got him his first telescope for Christmas. His dad works too much and doesn’t have much time during the day to spend with Thomas, so they’re planning to take the telescope out at night soon. His mom thinks they should go when something interesting is happening, like a meteor shower or an eclipse. 
 
-Scenario:
-
+**Scenario:**  
 -- FILL --
 
+---
 
 # George
 
-Age: 48
 
-Gender: Male
 
-Job Title: Principal Radio Astronomer
+**Age:** 48  
+**Gender:** Male  
+**Job Title:** Principal Radio Astronomer  
+**Employer:** National Radio Astronomy Observatory  
+**Education:**  PhD in Astronomy  
+**Lives in:** Charlottesville, VA
 
-Employer: National Radio Astronomy Observatory 
+**Hobbies:** 
+- Rock climbing
+- Fishing 
 
-Education: PhD in Astronomy
+**Goals:** 
+- Wants an option to see in-depth information on what he perceives in the sky
+- Wants the ability to orchestrate events to witness the objects in the sky with like-minded individuals
 
-Lives in: Charlottesville, VA
-
-Hobbies: Rock climbing, fishing 
-
-Goals: 
-
-Wants an option to see in-depth information on what he perceives in the sky
-Wants the ability to orchestrate events to witness the objects in the sky with like-minded individuals
-Notes: 
+**Notes:**   
 George is part family man and part man of science. He has always been interested in space since childhood, and he wants to share his passion with others. While the stress and problems of pursuing his passions at work can affect him at times, he never seems to lose the energy that a normal person would during his off-hours. Constantly, he would drag his family to areas where they could best view the exciting sky phenomena that occur, along with bringing his 15-year-old son to the beautiful Virginia lakes for fishing.
 
-Scenario:
-
+**Scenario:**  
 -- FILL --
 
-
+---
 
 # Sage
 
 <img width="272" height="260" alt="Screenshot from 2026-09-15 15-26-18" src="https://github.com/user-attachments/assets/d47010b3-0e50-4f59-b90d-4ce867f1c7b3" />
 
-Age: 34
+**Age:** 34  
+**Gender:** Female     
+**Job Title:** Sales and Marketing  
+**Employer:** Technology Solutions Inc.  
+**Education:** Bachelors in Marketing/Sales Analytics  
+**Lives in:** Glendale, CA
 
-Gender: Female
+**Hobbies:** 
+- Outdoors/Hiking
+- Reading
+- Photography 
 
-Job Title: Sales and Marketing
-
-Employer: Technology Solutions Inc.
-
-Education: Bachelors in Marketing/Sales Analytics
-
-Lives in: Glendale, CA
-
-Hobbies:  Outdoors/Hiking, reading, photography 
-
-Goals: 
+**Goals:** 
 - Wants to plan her camping trip with stargazing in mind
 - Wants to go on clique, romantic dates with her boyfriend
 
-Notes:
-
+**Notes:**  
 Sage lives in Glendale, CA with her boyfriend in a small apartment. They have been dating for a few years and originally met while hiking. They both enjoy the outdoors and like to hike on the weekends where they watch the sunset before heading home. When they aren’t enjoying the outdoors, Sage likes to hangout with her friends and talk about new books she's been reading and photos she's taken. 
 
-Scenario:
-
+**Scenario:**  
 Sage is wanting to propose to her boyfriend at their favorite hiking spot. She wants the occasion to be special, so she is hoping that there is a full moon to create natural lighting through the trees and shrubbery for their proposal photos. She also hopes he says yes. 
 
