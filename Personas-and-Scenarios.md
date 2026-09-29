@@ -1,6 +1,6 @@
 # Thomas 
 
-<img width="1200" height="675" alt="dLuq8JX3XTcUaEXZLAaaHG-1200-80" src="https://github.com/user-attachments/assets/846ddde9-c854-4576-8d3e-07c2c0e1d48b" />
+<img width="600" height="337" alt="dLuq8JX3XTcUaEXZLAaaHG-1200-80" src="https://github.com/user-attachments/assets/846ddde9-c854-4576-8d3e-07c2c0e1d48b" />
 
 **Age:** 10  
 **Gender:** Male  
