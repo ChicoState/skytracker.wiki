@@ -1,6 +1,6 @@
 # Thomas 
 
-<img width="600" height="337" alt="dLuq8JX3XTcUaEXZLAaaHG-1200-80" src="https://github.com/user-attachments/assets/846ddde9-c854-4576-8d3e-07c2c0e1d48b" />
+<img width="1200" height="675" alt="dLuq8JX3XTcUaEXZLAaaHG-1200-80" src="https://github.com/user-attachments/assets/846ddde9-c854-4576-8d3e-07c2c0e1d48b" />
 
 **Age:** 10  
 **Gender:** Male  
@@ -83,7 +83,7 @@ Sage is wanting to propose to her boyfriend at their favorite hiking spot. She w
 
 # Design Sketch
 
-<img width="4032" height="3024" alt="IMG_7242" src="https://github.com/user-attachments/assets/1a952a1a-23fb-4c71-b2fc-c019445957b7" />
+<img width="1008" height="756" alt="IMG_7242" src="https://github.com/user-attachments/assets/1a952a1a-23fb-4c71-b2fc-c019445957b7" />
 
 This is the general workflow of SkyTracker. The main pages are Calendar, News, and Map.
 
