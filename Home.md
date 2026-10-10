@@ -1,4 +1,4 @@
-#Skytracker
+# Skytracker
 ## UX Team
 - [Tristen Hale]() - Initial report draft (Phase 1)
 
