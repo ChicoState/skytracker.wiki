@@ -1,4 +1,6 @@
-# Thomas 
+# Personas
+
+## Thomas 
 
 <img width="1200" height="675" alt="dLuq8JX3XTcUaEXZLAaaHG-1200-80" src="https://github.com/user-attachments/assets/846ddde9-c854-4576-8d3e-07c2c0e1d48b" />
 
@@ -21,12 +23,9 @@
 **Notes:**  
 Thomas is a very active, curious fifth-grader with a budding interest in astronomy. He has a poster of the solar system on his bedroom wall. His parents are not very well-off, but they want to encourage his interests, so they just got him his first telescope for Christmas. His dad works too much and doesn’t have much time during the day to spend with Thomas, so they’re planning to take the telescope out at night soon. His mom thinks they should go when something interesting is happening, like a meteor shower or an eclipse. 
 
-**Scenario:**  
-Thomas has been practicing with his new telescope on the balcony of their apartment, but wants to go somewhere with less light pollution. His mom is going to start planning a trip.
-
 ---
 
-# George
+## George
 
 <img width="740" height="493" alt="astronomer-fieldresearch-naturallandscapes_882186-14345" src="https://github.com/user-attachments/assets/9b268202-a0be-4e5a-be51-9f80988e6417" />
 
@@ -53,7 +52,7 @@ George just had a double shift at work right before the week ended and hasn’t 
 
 ---
 
-# Sage
+## Sage
 
 <img width="272" height="260" alt="Screenshot from 2026-09-15 15-26-18" src="https://github.com/user-attachments/assets/d47010b3-0e50-4f59-b90d-4ce867f1c7b3" />
 
@@ -76,5 +75,13 @@ George just had a double shift at work right before the week ended and hasn’t 
 **Notes:**  
 Sage lives in Glendale, CA with her boyfriend in a small apartment. They have been dating for a few years and originally met while hiking. They both enjoy the outdoors and like to hike on the weekends where they watch the sunset before heading home. When they aren’t enjoying the outdoors, Sage likes to hangout with her friends and talk about new books she's been reading and photos she's taken. 
 
-**Scenario:**  
+# Scenarios
+
+## Thomas 
+Thomas has been practicing with his new telescope on the balcony of their apartment, but wants to go somewhere with less light pollution. His mom is going to start planning a trip.
+
+## George 
+George just had a double shift at work right before the week ended and hasn’t had the time to plan and discuss with his family about the imminent stargazing they could do the next day. While eating dinner with the family, he vehemently complains to his wife that he would have preferred to get notifications about future events at a reasonable time before they happen.
+
+## Sage 
 Sage is wanting to propose to her boyfriend at their favorite hiking spot. She wants the occasion to be special, so she is hoping that there is a full moon to create natural lighting through the trees and shrubbery for their proposal photos. She also hopes he says yes. 
