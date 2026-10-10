@@ -10,8 +10,14 @@
 ### Phase I: Analyzing Users, Competitors, and Initial Designs
 empty
 
+[full report](https://github.com/ChicoState/skytracker/wiki/Phase-1)
+
 ### Phase 2:
 empty
 
+[full report]()
+
 ### Phase 3:
 empty
+
+[full report]()
