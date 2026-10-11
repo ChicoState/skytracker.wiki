@@ -9,7 +9,14 @@
 
 ## Executive Summaries
 ### Phase I: Analyzing Users, Competitors, and Initial Designs
-empty
+
+1. Competitive analysis revealed that our **competitors** have **similar core features** with the major **differences** coming from an emphasis on certain **event types** or a **depth of information**. 
+
+2. Heuristic evaluation revealed that our major competitor should be [AstroCal](https://astrocal.ca/). Its **weaknesses** were in **UI and formatting**, while it **excelled** at proving a maximum amount of **user control** while being **incredibly simple**. Following a similar formula (with improvements) would be _highly effective_ at retaining users. 
+
+3. The creation of Personas and Scenarios revealed that important, key features for the app needs to include **notifying** the user about **when and where** events take place.  
+
+4. Our early Sketches and Wireframes focus on **simple navigation** and **contained features** to each page. This means users only need to _traverse to one page to complete a task_, such as placing the location search inside the calendar view and not as a separate tab.
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-1)
 
