@@ -9,7 +9,7 @@
 - [Sketches](https://github.com/ChicoState/skytracker/wiki/Sketches)
 
 ## Executive Summaries
-### Phase I: Analyzing Users, Competitors, and Initial Designs
+### Phase 1: Analyzing Users, Competitors, and Initial Designs
 
 1. Competitive analysis revealed that our **competitors** have **similar core features** with the major **differences** coming from an emphasis on certain **event types** or a **depth of information**. 
 
