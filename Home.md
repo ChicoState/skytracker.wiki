@@ -2,7 +2,7 @@
 ## UX Team
 - [Tristen Hale]() - Initial report draft (Phase 1)
 - [Josiah Lawrence](https://github.com/joe-the-mystic/ux-joe-the-mystic) - Editing and heuristic evaluation
-- [[Christian Hatfield]() - 
+- [Christian Hatfield]() - 
 
 ## Design Artifacts
 - [Personas and Scenarios](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios)
