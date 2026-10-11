@@ -1,4 +1,4 @@
-# Phase I: Analyzing Users, Competitors, and Initial Designs
+# Phase 1: Analyzing Users, Competitors, and Initial Designs
 
 
 ## Introduction
