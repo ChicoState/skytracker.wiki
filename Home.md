@@ -2,7 +2,7 @@
 ## UX Team
 - [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase 1)
 - [Josiah Lawrence](https://github.com/joe-the-mystic/ux-joe-the-mystic) - Editing and heuristic evaluation
-- [Christian Hatfield]() - 
+- [Christian Hatfield](https://github.com/DragonBlessed/ux-DragonBlessed) - Addendums to heuristic evaluation
 
 ## Design Artifacts
 - [Personas and Scenarios](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios)
@@ -18,6 +18,10 @@
 3. The creation of Personas and Scenarios revealed that important, key features for the app needs to include **notifying** the user about **when and where** events take place.  
 
 4. Our early Sketches and Wireframes focus on **simple navigation** and **contained features** to each page. This means users only need to _traverse to one page to complete a task_, such as placing the location search inside the calendar view and not as a separate tab.
+
+5. Location-based features appeared across all four competitors, suggesting that location selection should be a priority for Skytracker.
+
+6. This phase provides an initial understanding of potential user needs by students, rather than the more comprehensive analysis expected from a professional UX team. Our findings are limited to competitor evaluations and proposed user scenarios, with direct user research needed to validate our assumptions.
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-1)
 
