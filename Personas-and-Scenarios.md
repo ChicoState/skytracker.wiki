@@ -77,9 +77,9 @@ Sage lives in Glendale, CA with her boyfriend in a small apartment. They have be
 
 ---
 
-## Sage
+## Jordan
 
-<img width="272" height="260" alt="Screenshot from 2026-09-15 15-26-18" src="https://github.com/user-attachments/assets/d47010b3-0e50-4f59-b90d-4ce867f1c7b3" />
+<img width="612" height="408" alt="f48fa2e8-52a8-4040-a221-a1649bf62c2f_612x408" src="https://github.com/user-attachments/assets/0b436d4a-bb3a-47d2-8d5f-3310585c3a52" />
 
 **Age:** 44  
 **Gender:** Male     
