@@ -75,6 +75,30 @@ George just had a double shift at work right before the week ended and hasn’t 
 **Notes:**  
 Sage lives in Glendale, CA with her boyfriend in a small apartment. They have been dating for a few years and originally met while hiking. They both enjoy the outdoors and like to hike on the weekends where they watch the sunset before heading home. When they aren’t enjoying the outdoors, Sage likes to hangout with her friends and talk about new books she's been reading and photos she's taken. 
 
+---
+
+## Sage
+
+<img width="272" height="260" alt="Screenshot from 2026-09-15 15-26-18" src="https://github.com/user-attachments/assets/d47010b3-0e50-4f59-b90d-4ce867f1c7b3" />
+
+**Age:** 44  
+**Gender:** Male     
+**Job Title:** Elementary teacher, part-time artist  
+**Employer:** Twin Pines Elementary  
+**Education:** Elementary education  
+**Lives in:** Waynesboro, VA
+
+**Hobbies:** 
+- Painting
+- coffee making
+
+**Goals:** 
+- Wants to teach his students about space for the next few weeks
+- Wants to encourage them to explore space in their spare time
+
+**Notes:**  
+Jordan, brother to George, lives in Waynesboro, Virginia in an apartment by himself. He has been working at Twin Pines Elementary with his 4th graders for a few months. When he isn’t teaching, he likes to make espresso in the mornings and paint in the evenings. He also regularly joins George and his family for dinner where they enjoy the night sky afterwards. 
+
 # Scenarios
 
 ## Thomas 
@@ -85,3 +109,6 @@ George just had a double shift at work right before the week ended and hasn’t 
 
 ## Sage 
 Sage is wanting to propose to her boyfriend at their favorite hiking spot. She wants the occasion to be special, so she is hoping that there is a full moon to create natural lighting through the trees and shrubbery for their proposal photos. She also hopes he says yes. 
+
+## Jordan 
+Jordan is an elementary school teacher in Waynesboro, Virginia. He has been working there for a few months and is looking forward to his upcoming space material because it reminds him of his brother George. He is looking for a website that provides information on astrological events and space news in order to provide a fun learning environment to his students.  
