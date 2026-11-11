@@ -26,7 +26,7 @@
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-I)
 
-### Phase II:
+### Phase II: Refining interaction and designing wireframes
 empty
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-II)
