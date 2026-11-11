@@ -12,6 +12,8 @@
 ## Executive Summaries
 ### Phase I: Analyzing Users, Competitors, and Initial Designs
 
+Initial competitor research and design on how Skytracker will innovate how users get astrological notifications and news
+
 1. Competitive analysis revealed that our **competitors** have **similar core features** with the major **differences** coming from an emphasis on certain **event types** or a **depth of information**. 
 
 2. Heuristic evaluation revealed that our major competitor should be [AstroCal](https://astrocal.ca/). Its **weaknesses** were in **UI and formatting**, while it **excelled** at proving a maximum amount of **user control** while being **incredibly simple**. Following a similar formula (with improvements) would be _highly effective_ at retaining users. 
