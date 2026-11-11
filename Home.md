@@ -7,6 +7,7 @@
 ## Design Artifacts
 - [Personas and Scenarios](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios)
 - [Sketches](https://github.com/ChicoState/skytracker/wiki/Sketches)
+- [Wireframes](https://github.com/ChicoState/skytracker/wiki/Wireframes)
 
 ## Executive Summaries
 ### Phase I: Analyzing Users, Competitors, and Initial Designs
