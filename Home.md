@@ -9,7 +9,7 @@
 - [Sketches](https://github.com/ChicoState/skytracker/wiki/Sketches)
 
 ## Executive Summaries
-### Phase 1: Analyzing Users, Competitors, and Initial Designs
+### Phase I: Analyzing Users, Competitors, and Initial Designs
 
 1. Competitive analysis revealed that our **competitors** have **similar core features** with the major **differences** coming from an emphasis on certain **event types** or a **depth of information**. 
 
@@ -23,14 +23,14 @@
 
 6. This phase provides an initial understanding of potential user needs by students, rather than the more comprehensive analysis expected from a professional UX team. Our findings are limited to competitor evaluations and proposed user scenarios, with direct user research needed to validate our assumptions.
 
-[full report](https://github.com/ChicoState/skytracker/wiki/Phase-1)
+[full report](https://github.com/ChicoState/skytracker/wiki/Phase-I)
 
-### Phase 2:
+### Phase II:
 empty
 
 [full report]()
 
-### Phase 3:
+### Phase III:
 empty
 
 [full report]()
