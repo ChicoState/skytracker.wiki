@@ -11,7 +11,6 @@
 
 ## Executive Summaries
 ### Phase I: Analyzing Users, Competitors, and Initial Designs
-
 Initial competitor research and design on how Skytracker will innovate how users get astrological notifications and news
 
 1. Competitive analysis revealed that our **competitors** have **similar core features** with the major **differences** coming from an emphasis on certain **event types** or a **depth of information**. 
@@ -29,7 +28,11 @@ Initial competitor research and design on how Skytracker will innovate how users
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-I)
 
 ### Phase II: Refining interaction and designing wireframes
-empty
+Initial cognitive walkthrough and informal feedback led to further design improvements
+
+1. The cognitive walkthrough revealed improvements to "system visibility" through the use of a 'confirmation' pop-up for the 'Export' feature.
+
+2. The cognitive walkthrough revealed that the 'Export' feature may confuse users trying to get notifications about upcoming events.
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-II)
 
