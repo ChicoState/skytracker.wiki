@@ -1,6 +1,6 @@
 # Skytracker
 ## UX Team
-- [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase 1)
+- [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase 1, 2)
 - [Josiah Lawrence](https://github.com/joe-the-mystic/ux-joe-the-mystic) - Editing and heuristic evaluation
 - [Christian Hatfield](https://github.com/DragonBlessed/ux-DragonBlessed) - Addendums to heuristic evaluation
 
