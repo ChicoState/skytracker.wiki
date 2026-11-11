@@ -36,24 +36,24 @@ The participants answered these questions in their feedback, which is explored i
 ## Findings
 
 ### Cognitive Walkthrough  
-The participants (n=3) of the coginitive walkthrough found that the 'Export' feature of the 'Calender' page was confusing. The wireframe did not have functionality if the user clicked on the 'Export' button, so there was no indication that the export function worked. It was also noted that while `.ics` files may be a standard convention for calender applications (ie. Google Calender), users might not know how to interact with the file after it has been exported from the site to their device. 
+The participants (n=3) of the coginitive walkthrough found that the 'Export' feature of the 'Calendar' page was confusing. The wireframe did not have functionality if the user clicked on the 'Export' button, so there was no indication that the export function worked. It was also noted that while `.ics` files may be a standard convention for calendar applications (ie. Google Calendar), users might not know how to interact with the file after it has been exported from the site to their device. 
 
 Listed below is a summary of the feedback from the participants of the cognitive walkthrough for each persona and scenario. 
 
 - [**George**](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios#george)
   > George wants to get notifications about future astrological events. He followed the summarized steps below. 
-  > 1\. Search website through Google
-  > 2\. Enter Homepage
-  > 3\. Got to 'Calender'
-  > 4\. Click 'Export'
+  > 1\. Search website through Google  
+  > 2\. Enter Homepage  
+  > 3\. Got to 'Calendar'  
+  > 4\. Click 'Export'  
   > 
   > George can easily get to the website and the correct page of the website. He is a little confused by the 'Export' feature and is unsure if there is another way to do this. He can do it, but it may require extra effort (ie. tutorial) to get it fully functioning
 - [**Sage**](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios#sage)
   > Sage wants to go camping and on dates with stargazing in mind, so she wants notifications. She followed the summarized steps below
   > 1\. Search website through Google
   > 2\. Enter Homepage
-  > 3\. Got to 'Calender'
-  > 4\. Set location and filters boxes within 'Calender'
+  > 3\. Got to 'Calendar'
+  > 4\. Set location and filters boxes within 'Calendar'
   > 5\. Click 'Export'
   > 6\. Navigate to 'News'
   > 
@@ -77,7 +77,7 @@ Listed below is a summary of the feedback from the participants of the cognitive
 
 From what we have discovered in Phase II, we need to adjust our design to better follow the usability guidelines "[**Visbility of System Status**](https://www.nngroup.com/articles/ten-usability-heuristics/#:~:text=1%3A-,Visibility%20of%20System%20Status,-The%20design%20should)" and "[**Match Between the System and the Real World**](https://www.nngroup.com/articles/ten-usability-heuristics/#:~:text=2%3A-,Match%20Between%20the%20System%20and%20the%20Real%20World,-The%20design%20should)". 
 
-It was noted from the cognitive walkthrough participants that the 'Export' feature lacked a system status, so users were left confused whether the feature functioned properly. We feel that by adding a pop-up to nofity the user the file was successfully downloaded or added to their calender (if that feature is possible), then we will greatly improve our "[**Visbility of System Status**](https://www.nngroup.com/articles/ten-usability-heuristics/#:~:text=1%3A-,Visibility%20of%20System%20Status,-The%20design%20should)".
+It was noted from the cognitive walkthrough participants that the 'Export' feature lacked a system status, so users were left confused whether the feature functioned properly. We feel that by adding a pop-up to nofity the user the file was successfully downloaded or added to their calendar (if that feature is possible), then we will greatly improve our "[**Visbility of System Status**](https://www.nngroup.com/articles/ten-usability-heuristics/#:~:text=1%3A-,Visibility%20of%20System%20Status,-The%20design%20should)".
 
 It was also noted from the cognitive walkthrough participants that the 'Export' feature could cause confusion as to whether it is the "correct" method to get notifications. We feel that by adding additional methods of getting notifications (ie. SMS, email) or improving how the export function is received from the user (ie. change from 'Export' to 'Add notifications') would greatly improve our "[**Match Between the System and the Real World**](https://www.nngroup.com/articles/ten-usability-heuristics/#:~:text=2%3A-,Match%20Between%20the%20System%20and%20the%20Real%20World,-The%20design%20should)". By changing how users receive their notifications or what the 'Export' function is called, we can improve a user's *natural mapping* and reduce possible frustrations. 
 
