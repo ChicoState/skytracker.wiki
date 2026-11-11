@@ -50,22 +50,22 @@ Listed below is a summary of the feedback from the participants of the cognitive
   > George can easily get to the website and the correct page of the website. He is a little confused by the 'Export' feature and is unsure if there is another way to do this. He can do it, but it may require extra effort (ie. tutorial) to get it fully functioning
 - [**Sage**](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios#sage)
   > Sage wants to go camping and on dates with stargazing in mind, so she wants notifications. She followed the summarized steps below
-  > 1\. Search website through Google
-  > 2\. Enter Homepage
-  > 3\. Got to 'Calendar'
-  > 4\. Set location and filters boxes within 'Calendar'
-  > 5\. Click 'Export'
-  > 6\. Navigate to 'News'
+  > 1\. Search website through Google  
+  > 2\. Enter Homepage  
+  > 3\. Got to 'Calendar'  
+  > 4\. Set location and filters boxes within 'Calendar'  
+  > 5\. Click 'Export'  
+  > 6\. Navigate to 'News'  
   > 
   > Sage can easily get to the website and the correct page of the website. She is a little confused by the 'Export' feature because she clicked 'Export' and there was no confirmation. 
 - [**Jordan**](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios#jordan)
   > Jordan wants to find astrological news for his elementary classroom. 
-  > 1\. Search website through Google
-  > 2\. Enter Homepage
-  > 3\. Scroll down to view more 'Featured Events'
-  > 4\. Click and view on a 'Featured Event'
-  > 5\. Go to 'News'
-  > 6\. Search for desired articles
+  > 1\. Search website through Google  
+  > 2\. Enter Homepage  
+  > 3\. Scroll down to view more 'Featured Events'  
+  > 4\. Click and view on a 'Featured Event'  
+  > 5\. Go to 'News'  
+  > 6\. Search for desired articles  
   > 
   > Jordan can easily get to the website and the correct page of the website. He is not confused about any of the interactions he had. 
 
