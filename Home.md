@@ -31,8 +31,8 @@ Initial competitor research and design on how Skytracker will innovate how users
 Initial cognitive walkthrough and informal feedback led to further design improvements
 
 1. The cognitive walkthrough revealed: 
-   - There can be improvements to "*system visibility*" through the use of a 'confirmation' pop-up for the 'Export' feature. There is **no visible progress** being shown to the user. 
-   - The **'Export' feature** may confuse users trying to get notifications about upcoming events because it **does not seem like the "correct solution"**.
+   - There can be improvements to "*system visibility*" through the use of a 'confirmation' pop-up for the 'Export' feature. There is ***no visible progress*** being shown to the user. 
+   - The ***'Export' feature*** may confuse users trying to get notifications about upcoming events because it ***does not seem like the "correct solution"***.
 
 2. The informal feedback revealed:
    - There are ***user privacy concerns*** due to the use of *location within the calendar feature*.
