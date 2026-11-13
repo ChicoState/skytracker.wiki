@@ -35,7 +35,10 @@ Initial cognitive walkthrough and informal feedback led to further design improv
    - The **'Export' feature** may confuse users trying to get notifications about upcoming events because it **does not seem like the "correct solution"**.
 
 2. The informal feedback revealed:
-   - *empty* (<u> *SE team has not given Informal Feedback to the UX team* </u>)
+   - There are **user privacy concerns** due to the use of *location within the calendar feature*.
+   - Events should have references to related information (ie. factoids, news)
+   - There should be *more information on visibility* (ie. elevation, weather)
+   - The UI should support light and dark mode, and *red mode* for better night vision. 
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-II)
 
