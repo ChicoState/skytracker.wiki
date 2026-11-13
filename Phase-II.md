@@ -35,8 +35,8 @@ Informal feedback is method to gather feedback about desired features, potential
 The Skytracker Software Engineering team demonstrated what has been accomplished within Phase I to a group of their peers, consisting of undergraduate software engineering students. After their demonstration, they were allowed to ask the audience two questions. 
 
 The two questions were:
-- "How much privacy would you give up for location services within Skytracker?"
-- "What features should added to Skytracker?"
+- How much privacy would you give up for location services within Skytracker?
+- What features should added to Skytracker?
 
 One of the Skytracker Software Engineers documented the audience responses, which are discussed in the **Findings** section below.
 
