@@ -48,8 +48,8 @@ Usability evaluation led to design affirmations and suggested changes
 1. The usability evaluation revealed:
    - participants understood what Skytracker is supposed to be
    - participants had **positive feedback**, with some suggestions
-   - the *location feature* needs improved clarity because it was *ignored*
-   - the *calendar event* and *export* features were *liked, but want improved clarity* between 'Add' and 'Export'
+   - the *location feature* needs ***improved clarity*** because it was *ignored*
+   - the *calendar event* and *export* features were ***liked, but want improved clarity*** between 'Add' and 'Export'
    - participants would use the site when finished, and recommend it to others
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-III)
