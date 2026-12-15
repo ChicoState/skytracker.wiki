@@ -1,6 +1,6 @@
 # Skytracker
 ## UX Team
-- [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase I, II), executive summary (Phase I, II)
+- [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase I, II, III), executive summary (Phase I, II, III)
 - [Josiah Lawrence](https://github.com/joe-the-mystic/ux-joe-the-mystic) - Editing and heuristic evaluation
 - [Christian Hatfield](https://github.com/DragonBlessed/ux-DragonBlessed) - Addendums to heuristic evaluation
 
@@ -8,6 +8,7 @@
 - [Personas and Scenarios](https://github.com/ChicoState/skytracker/wiki/Personas-and-Scenarios)
 - [Sketches](https://github.com/ChicoState/skytracker/wiki/Sketches)
 - [Wireframes](https://github.com/ChicoState/skytracker/wiki/Wireframes)
+- [Prototype](https://github.com/ChicoState/skytracker/wiki/Prototype)
 
 ## Executive Summaries
 ### Phase I: Analyzing Users, Competitors, and Initial Designs
