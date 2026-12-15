@@ -10,8 +10,8 @@ This is the 'Home' page and it the main page that all users are directed to upon
 This is the 'Calendar' page and it is the page where users can create or update an `.ics` file to add to their calendar application (ie. Google Calendar). It can be accessed from [**Home**](https://github.com/ChicoState/skytracker/wiki/Wireframes#home) or [**News**](https://github.com/ChicoState/skytracker/wiki/Wireframes#news) pages.
 
 The 'Calendar' page has two main features:
-- '[**Import**](https://github.com/ChicoState/skytracker/wiki/Wireframes#import)'
-- '[**Export**](https://github.com/ChicoState/skytracker/wiki/Wireframes#export)'
+- [**Import**](https://github.com/ChicoState/skytracker/wiki/Wireframes#import)
+- [**Export**](https://github.com/ChicoState/skytracker/wiki/Wireframes#export)
 
 ### Import
 **IMAGE HERE**
