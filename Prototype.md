@@ -14,12 +14,12 @@ The 'Calendar' page has two main features:
 - [**Export**](https://github.com/ChicoState/skytracker/wiki/Prototype#export)
 
 ### Import
-<img width="756" height="491" alt="Calendar-Import-S" src="https://github.com/user-attachments/assets/e55a8389-6fd7-4558-8b9c-83449a9f3324" />
+<img width="1016" height="658" alt="Screenshot from 2026-12-15 14-23-18" src="https://github.com/user-attachments/assets/b69a0b2f-d5df-47c6-a094-da49c1ab47d9" />
 
 By selecting 'Import', the user is selecting and updating an existing `.ics` file. The files existing events will be loaded into the application. Then the user will adjust the location and/or filters to select what kinds of events they want notifications for. The user will re-export the file by selecting 'Export', where a *new* `.ics` file is created with the *updated notifications*.
 
 ### Export
-<img width="756" height="491" alt="Calendar-Export-S" src="https://github.com/user-attachments/assets/72159625-dd16-4337-96f0-24f480ece8f0" />
+<img width="1016" height="658" alt="Screenshot from 2026-12-15 14-23-08" src="https://github.com/user-attachments/assets/e4a9e481-3f0c-4bf1-8827-9267ad4c1f4d" />
 
 By selecting 'Export', the user is creating a new `.ics` file. The user will adjust the location and/or filters to select what kinds of events they want notifications for. The user gets the `.ics` file by selecting 'Export'. 
 
