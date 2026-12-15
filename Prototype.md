@@ -1,5 +1,5 @@
 ## Home
-<img width="1512" height="1442" alt="Home Page" src="https://github.com/user-attachments/assets/944a8817-fc24-40cd-a12c-dbcedc45bd1d" />
+<img width="756" height="491" alt="Home Page" src="https://github.com/user-attachments/assets/944a8817-fc24-40cd-a12c-dbcedc45bd1d" />
 
 This is the 'Home' page and it the main page that all users are directed to upon loading the website. It has access to the [**Calendar**](https://github.com/ChicoState/skytracker/wiki/Wireframes#calendar) and [**News**](https://github.com/ChicoState/skytracker/wiki/Wireframes#news) pages. It has has 'Featured Events' that users can add to their calendar. 
 
@@ -29,7 +29,7 @@ By selecting 'Export', the user is creating a new `.ics` file. The user will adj
 
 This is the 'News' page and it is the page where users can view astrological related news. It can be accessed from the [**Home**](https://github.com/ChicoState/skytracker/wiki/Wireframes#home) and '[**Calendar**](https://github.com/ChicoState/skytracker/wiki/Wireframes#calendar) pages.
 
-The 'News' page has [**Articles**](https://github.com/ChicoState/skytracker/wiki/Prototype#import).
+The 'News' page has [**Articles**](https://github.com/ChicoState/skytracker/wiki/Prototype#article).
 
 ### Article
 <img width="756" height="647" alt="News Article 1" src="https://github.com/user-attachments/assets/6736bdb6-7e9c-4372-8484-ba4fb5905f4a" />
