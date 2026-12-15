@@ -1,6 +1,6 @@
 # Skytracker
 ## UX Team
-- [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase I, II, III), executive summary (Phase I, II, III)
+- [Tristen Hale](https://thale-chico.github.io/ux-thale-chico/) - Initial report draft (Phase I, II, III), Executive summary (Phase I, II, III)
 - [Josiah Lawrence](https://github.com/joe-the-mystic/ux-joe-the-mystic) - Editing and heuristic evaluation
 - [Christian Hatfield](https://github.com/DragonBlessed/ux-DragonBlessed) - Addendums to heuristic evaluation
 
@@ -43,7 +43,13 @@ Initial cognitive walkthrough and informal feedback led to further design improv
 
 [full report](https://github.com/ChicoState/skytracker/wiki/Phase-II)
 
-### Phase III:
-empty
+### Phase III: Usability Evaluation
+Usability evaluation led to design affirmations and suggested changes
+1. The usability evaluation revealed:
+   - participants understood what Skytracker is supposed to be
+   - participants had **positive feedback**, with some suggestions
+   - the *location feature* needs improved clarity because it was *ignored*
+   - the *calendar event* and *export* features were *liked, but want improved clarity* between 'Add' and 'Export'
+   - participants would use the site when finished, and recommend it to others
 
-[full report]()
+[full report](https://github.com/ChicoState/skytracker/wiki/Phase-III)
