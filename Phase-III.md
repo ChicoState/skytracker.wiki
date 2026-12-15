@@ -1,4 +1,4 @@
-Phase III: Usability Evaluation
+# Phase III: Usability Evaluation
 
 ## Introduction
 The findings from Phase I and II helped us identify core features that our competitors did not have that ultimately led to our initial sketches and wireframes. From this, we built an interactive *prototype*, which was used for *usability testing* with external participants. 
